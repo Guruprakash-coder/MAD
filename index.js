@@ -44,7 +44,7 @@ const FoodLogSchema = new mongoose.Schema({
 const FoodLog = mongoose.model('FoodLog', FoodLogSchema);
 
 // 4. Connect to Database and Start Server
-const connectionString = 'mongodb+srv://MadFitness:Guru0598@cluster0.j5wuusb.mongodb.net/maddb?retryWrites=true&w=majority&appName=Cluster0';
+const connectionString = 'vsvjvsj';
 mongoose.connect(connectionString)
   .then(() => {
     console.log('✅ MongoDB connected successfully!');
